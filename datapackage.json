@@ -1,38 +1,35 @@
 {
-  "name": "world-wealth-and-income-database",
-  "title": "World Wealth and Income Database",
-  "description": "Historical country-level income and wealth distribution indicators and notes from the World Top Incomes Database extract.",
-  "profile": "data-package",
-  "licenses": [
+  "title": "The World Top Incomes Database",
+  "name": "world-top-incomes-database",
+  "keywords": [
+    "todo.isitopendata"
+  ],
+  "license": {
+    "title": "License not specified",
+    "type": "notspecified"
+  },
+  "resources": [
     {
-      "name": "notspecified",
-      "title": "License not specified"
+      "description": "Extracted full dump of data as of 2012-01-07.",
+      "format": "CSV",
+      "hash": "md5:eb836e81db80ba365e46ac378ce7f355",
+      "name": "data-csv",
+      "title": "data.csv",
+      "path": "data/data.csv"
+    },
+    {
+      "description": "Notes in CSV form for the dataset as of 2012-01-07",
+      "format": "CSV",
+      "hash": "md5:3e041c308816a88b42d123b600b0a7fe",
+      "name": "notes-csv",
+      "title": "notes.csv",
+      "path": "data/notes.csv"
     }
   ],
   "sources": [
     {
-      "name": "World Top Incomes Database",
-      "path": "http://g-mond.parisschoolofeconomics.eu/topincomes/",
-      "title": "Facundo Alvaredo, Tony Atkinson, Thomas Piketty and Emmanuel Saez"
+      "name": "Facundo Alvaredo, Tony Atkinson, Thomas Piketty and Emmanuel Saez",
+      "web": "http://g-mond.parisschoolofeconomics.eu/topincomes/"
     }
-  ],
-  "resources": [
-    {
-      "name": "data",
-      "path": "data/data.csv",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "profile": "tabular-data-resource",
-      "encoding": "utf-8"
-    },
-    {
-      "name": "notes",
-      "path": "data/notes.csv",
-      "format": "csv",
-      "mediatype": "text/csv",
-      "profile": "tabular-data-resource",
-      "encoding": "utf-8"
-    }
-  ],
-  "version": "0.1.0"
+  ]
 }
