@@ -11,25 +11,2884 @@
   "resources": [
     {
       "description": "Extracted full dump of data as of 2012-01-07.",
-      "format": "CSV",
+      "format": "csv",
       "hash": "md5:eb836e81db80ba365e46ac378ce7f355",
       "name": "data-csv",
       "title": "data.csv",
-      "path": "data/data.csv"
+      "path": "data/data.csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Country",
+            "type": "string"
+          },
+          {
+            "name": "Year",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.25% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.15% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.05% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.05% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.05% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05-0.01% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05-0.01% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05-0.01% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.05% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05-0.01% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Non-wage income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Property income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Other",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Non-wage income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Property income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Other",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Non-wage income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Property income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Other",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Non-wage income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Property income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Other",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Non-wage income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Property income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Other",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Non-wage income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Number of adults",
+            "type": "string"
+          },
+          {
+            "name": "Number of tax units",
+            "type": "string"
+          },
+          {
+            "name": "Number of tax units-married couples & single adults",
+            "type": "string"
+          },
+          {
+            "name": "Number of tax units-adults",
+            "type": "string"
+          },
+          {
+            "name": "Number of tax returns",
+            "type": "string"
+          },
+          {
+            "name": "Income control",
+            "type": "string"
+          },
+          {
+            "name": "Income control-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Price index",
+            "type": "string"
+          },
+          {
+            "name": "Average income per tax unit",
+            "type": "string"
+          },
+          {
+            "name": "Average income per tax unit-married couples & single adults",
+            "type": "string"
+          },
+          {
+            "name": "Average income per tax unit-adults",
+            "type": "string"
+          },
+          {
+            "name": "Average income per tax unit-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Average income per adult",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Bottom 90% average income",
+            "type": "string"
+          },
+          {
+            "name": "Bottom 90% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Bottom 90% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.25% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.15% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.05% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05-0.01% average income",
+            "type": "string"
+          },
+          {
+            "name": "P90 income threshold",
+            "type": "string"
+          },
+          {
+            "name": "P95 income threshold",
+            "type": "string"
+          },
+          {
+            "name": "P99 income threshold",
+            "type": "string"
+          },
+          {
+            "name": "P99.5 income threshold",
+            "type": "string"
+          },
+          {
+            "name": "P99.9 income threshold",
+            "type": "string"
+          },
+          {
+            "name": "P99.99 income threshold",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Bottom 90% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "P90 income threshold-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "P95 income threshold-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "P99 income threshold-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "P99.5 income threshold-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "P99.9 income threshold-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "P99.99 income threshold-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Pareto-Lorenz coefficient",
+            "type": "string"
+          },
+          {
+            "name": "Inverted Pareto-Lorenz coefficient",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     },
     {
       "description": "Notes in CSV form for the dataset as of 2012-01-07",
-      "format": "CSV",
+      "format": "csv",
       "hash": "md5:3e041c308816a88b42d123b600b0a7fe",
       "name": "notes-csv",
       "title": "notes.csv",
-      "path": "data/notes.csv"
+      "path": "data/notes.csv",
+      "mediatype": "text/csv",
+      "profile": "tabular-data-resource",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Country",
+            "type": "string"
+          },
+          {
+            "name": "column_2",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.25% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.15% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.05% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.05% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.05% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05-0.01% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05-0.01% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05-0.01% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income share",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income share-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income share-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income share-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.05% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05-0.01% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income share-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income share-including capital gains-LAD",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Non-wage income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Property income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Other",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Non-wage income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Property income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Other",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Non-wage income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Property income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Other",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Non-wage income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Property income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Other",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Non-wage income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Property income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Other",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Non-wage income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Wages, salaries and pensions",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Professional income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Dividends",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Interest Income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Investment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Farming income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Business income (industry, commerce)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Capital income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Non-commercial business income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Rents",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Self-employment income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Entrepreneurial income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% income composition-Capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% capital gains (a)",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% capital gains (b)",
+            "type": "string"
+          },
+          {
+            "name": "Number of adults",
+            "type": "string"
+          },
+          {
+            "name": "Number of tax units",
+            "type": "string"
+          },
+          {
+            "name": "Number of tax units-married couples & single adults",
+            "type": "string"
+          },
+          {
+            "name": "Number of tax units-adults",
+            "type": "string"
+          },
+          {
+            "name": "Number of tax returns",
+            "type": "string"
+          },
+          {
+            "name": "Income control",
+            "type": "string"
+          },
+          {
+            "name": "Income control-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Price index",
+            "type": "string"
+          },
+          {
+            "name": "Average income per tax unit",
+            "type": "string"
+          },
+          {
+            "name": "Average income per tax unit-married couples & single adults",
+            "type": "string"
+          },
+          {
+            "name": "Average income per tax unit-adults",
+            "type": "string"
+          },
+          {
+            "name": "Average income per tax unit-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Average income per adult",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Bottom 90% average income",
+            "type": "string"
+          },
+          {
+            "name": "Bottom 90% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Bottom 90% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.25% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.15% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% average income-tax units",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% average income-adults",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.05% average income",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.05-0.01% average income",
+            "type": "string"
+          },
+          {
+            "name": "P90 income threshold",
+            "type": "string"
+          },
+          {
+            "name": "P95 income threshold",
+            "type": "string"
+          },
+          {
+            "name": "P99 income threshold",
+            "type": "string"
+          },
+          {
+            "name": "P99.5 income threshold",
+            "type": "string"
+          },
+          {
+            "name": "P99.9 income threshold",
+            "type": "string"
+          },
+          {
+            "name": "P99.99 income threshold",
+            "type": "string"
+          },
+          {
+            "name": "Top 10% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 5% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 1% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.01% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Bottom 90% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 10-5% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 5-1% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 1-0.5% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.5-0.1% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Top 0.1-0.01% average income-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "P90 income threshold-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "P95 income threshold-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "P99 income threshold-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "P99.5 income threshold-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "P99.9 income threshold-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "P99.99 income threshold-including capital gains",
+            "type": "string"
+          },
+          {
+            "name": "Pareto-Lorenz coefficient",
+            "type": "string"
+          },
+          {
+            "name": "Inverted Pareto-Lorenz coefficient",
+            "type": "string"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
     }
   ],
   "sources": [
     {
       "name": "Facundo Alvaredo, Tony Atkinson, Thomas Piketty and Emmanuel Saez",
       "web": "http://g-mond.parisschoolofeconomics.eu/topincomes/"
+    }
+  ],
+  "profile": "data-package",
+  "licenses": [
+    {
+      "name": "notspecified",
+      "title": "License not specified"
     }
   ]
 }
