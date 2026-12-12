@@ -1,5 +1,6 @@
 {
-  "title": "The World Top Incomes Database",
+  "title": "Top income shares in 26 countries, 1875 to 2010",
+  "description": "The richest 1% of Americans took 18% of income in 2007, as much as in 1928 and more than twice their share in the 1970s; in France the share stayed under 9%. The data gives the income shares of top earners from tax records for 26 countries, some back to 1875, as compiled in 2012 by Facundo Alvaredo, Tony Atkinson, Thomas Piketty and Emmanuel Saez.",
   "name": "world-top-incomes-database",
   "keywords": [
     "todo.isitopendata"
@@ -2889,6 +2890,148 @@
     {
       "name": "notspecified",
       "title": "License not specified"
+    }
+  ],
+  "views": [
+    {
+      "name": "top1-us-france",
+      "title": "America's top 1% regained their 1920s share of income; France's did not",
+      "resources": [
+        "data-csv"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "filter": "datum.Country == 'United States' || datum.Country == 'France'"
+          },
+          {
+            "calculate": "toNumber(datum['Top 1% income share'])",
+            "as": "share"
+          },
+          {
+            "calculate": "toNumber(datum.Year)",
+            "as": "yr"
+          },
+          {
+            "filter": "isValid(datum.share) && isFinite(datum.share) && datum.yr >= 1900"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "line"
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative",
+                "axis": {
+                  "title": null,
+                  "format": "d"
+                }
+              },
+              "y": {
+                "field": "share",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0,
+                    25
+                  ]
+                },
+                "axis": {
+                  "title": "Share of income going to the top 1% (%)"
+                }
+              },
+              "color": {
+                "field": "Country",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "United States",
+                    "France"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "Country",
+                  "type": "nominal"
+                },
+                {
+                  "field": "yr",
+                  "type": "quantitative",
+                  "format": "d",
+                  "title": "Year"
+                },
+                {
+                  "field": "share",
+                  "type": "quantitative",
+                  "format": ".1f",
+                  "title": "Top 1% share (%)"
+                }
+              ]
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "yr": 1930,
+                  "share": 21.5,
+                  "Country": "United States"
+                },
+                {
+                  "yr": 1982,
+                  "share": 5.5,
+                  "Country": "France"
+                }
+              ]
+            },
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "fontSize": 11
+            },
+            "encoding": {
+              "x": {
+                "field": "yr",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "share",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "Country"
+              },
+              "color": {
+                "field": "Country",
+                "type": "nominal",
+                "legend": null,
+                "scale": {
+                  "domain": [
+                    "United States",
+                    "France"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#8b929d"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
     }
   ]
 }
