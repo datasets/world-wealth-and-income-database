@@ -1,8 +1,10 @@
 <a className="gh-badge" href="https://datahub.io/core/world-wealth-and-income-database"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-The richest 1% of Americans took 18% of income in 2007, close to their 1928 peak and more than twice their share in the 1970s; in France the share stayed under 9%. The data gives the income shares of top earners from tax records for 26 countries, some back to 1875, as compiled in 2012 by Facundo Alvaredo, Tony Atkinson, Thomas Piketty and Emmanuel Saez.
+The richest 1% of Americans took 18% of income in 2007, close to their 1928 peak and more than twice their share in the 1970s; in France it stayed under 9% from the late 1960s. The data gives the income shares of top earners from tax records for 26 countries, some back to 1875, as compiled in 2012 by Facundo Alvaredo, Tony Atkinson, Thomas Piketty and Emmanuel Saez.
 
-From [about page](http://g-mond.parisschoolofeconomics.eu/topincomes/):
+This is a copy taken on 7 January 2012 and is not updated. The original site has closed; its successor, the [World Inequality Database](https://wid.world/data/), has newer figures and has revised many of these. The US shares here leave out capital gains.
+
+From the [about page](https://web.archive.org/web/20121012024027/http://g-mond.parisschoolofeconomics.eu/topincomes/) (archived copy):
 
 > There has been a marked revival of interest in the study of the distribution of top incomes using tax data. Beginning with the research by Piketty of the long-run distribution of top incomes in France (2001, 2003), a succession of studies has constructed top income share time series over the long-run for more than twenty countries to date. These projects have generated a large volume of data, which are intended as a research resource for further analysis.
 >
