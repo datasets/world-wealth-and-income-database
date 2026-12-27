@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/world-wealth-and-income-database"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-The richest 1% of Americans took 18% of income in 2007, close to their 1928 peak and more than twice their share in the 1970s; in France it stayed under 9% from the late 1960s. The data gives the income shares of top earners from tax records for 26 countries, some back to 1875, as compiled in 2012 by Facundo Alvaredo, Tony Atkinson, Thomas Piketty and Emmanuel Saez.
+The richest 1% of Americans took 18% of income in 2007, close to their 1928 peak and more than twice their share in the 1970s; in France it stayed under 9% from the late 1960s. The data gives the income shares of top earners in 26 countries, as far back as 1875 for Norway, as compiled in 2012 by Facundo Alvaredo, Tony Atkinson, Thomas Piketty and Emmanuel Saez. Most come from tax records; China's come from household surveys.
 
 This is a copy taken on 7 January 2012 and is not updated. The original site has closed; its successor, the [World Inequality Database](https://wid.world/data/), has newer figures and has revised many of these. The US shares here leave out capital gains.
 
